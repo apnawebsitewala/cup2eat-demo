@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CUP2EAT — Edible Cups | Eat Your Drink</title>
+<meta name="description" content="CUP2EAT edible cups — Chocolate, Vanilla aur Elaichi flavours. Chai, coffee, ice cream ke liye eco-friendly cups jo peene ke baad kha bhi sakte ho. Pan India delivery, wholesale enquiry WhatsApp par.">
+<meta name="theme-color" content="#2b1a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b1a12'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' fill='%23e8cdb5' text-anchor='middle'%3EC2%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  :root{
+    --ink:#2b1a12; --ink2:#1d110a; --paper:#fbf5ec; --paper2:#f4ebdd;
+    --gold:#d9a05b; --gold2:#eed6b8; --green:#7a8b5a;
+    --text:#33241b; --muted:#77675b; --line:rgba(43,26,18,.12);
+    --head:Georgia,'Times New Roman',serif;
+    --body:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+    --shadow:0 20px 50px rgba(43,26,18,.14);
+  }
+  body{font-family:var(--body);background:var(--paper);color:var(--text);line-height:1.65;overflow-x:hidden;padding-bottom:78px;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold);color:var(--ink)}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--head);font-weight:500;line-height:1.02}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .announce{background:var(--ink);color:var(--gold2);text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+  .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:rgba(251,245,236,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;backdrop-filter:blur(10px)}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+  .mono{width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--gold2);display:grid;place-items:center;font-family:var(--head);font-size:17px}
+  .bname{font-family:var(--head);font-size:21px;color:var(--ink);line-height:1}
+  .bname small{display:block;font-family:var(--body);font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+  .nav-cta{text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;white-space:nowrap;transition:transform .25s}
+  .nav-cta:hover{transform:translateY(-2px)}
+
+  .hero{position:relative;color:#fff;overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;min-height:92svh;padding:110px 0 80px}
+  .hero-media{position:absolute;inset:0;z-index:-3;background:var(--ink)}
+  .hero-media img{width:100%;height:100%;object-fit:cover;filter:brightness(.78) saturate(.92);animation:ken 20s ease-in-out infinite alternate}
+  @keyframes ken{from{transform:scale(1)}to{transform:scale(1.08) translate(-1%,-1%)}}
+  .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(29,17,10,.42),rgba(29,17,10,.14) 34%,rgba(29,17,10,.88) 82%,var(--ink2))}
+  .hero-inner{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+  .kicker{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);margin-bottom:18px}
+  .kicker::before{content:"";width:40px;height:1px;background:var(--gold)}
+  .hero h1{font-size:clamp(48px,12vw,92px);max-width:760px;text-shadow:0 8px 36px rgba(0,0,0,.3)}
+  .hero h1 em{font-style:italic;color:var(--gold2)}
+  .lead{max-width:540px;margin-top:16px;color:rgba(255,255,255,.82);font-size:16px;line-height:1.8}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 26px;border-radius:999px;font-family:var(--body);font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer;transition:transform .25s}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),#f0d3a8);color:var(--ink);box-shadow:0 16px 34px rgba(217,160,91,.3)}
+  .btn-gold::after{content:"";position:absolute;top:0;left:-90%;width:42%;height:100%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3.6s infinite}
+  @keyframes shine{0%{left:-90%}45%{left:140%}100%{left:140%}}
+  .btn-ghost{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(8px)}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+  .chip{font-size:12px;font-weight:600;color:rgba(255,255,255,.92);padding:9px 14px;border-radius:999px;border:1px solid rgba(238,214,184,.4);background:rgba(255,255,255,.07);backdrop-filter:blur(8px)}
+
+  .ticker{background:linear-gradient(90deg,var(--gold2),#f7ead6,var(--gold2));color:var(--ink);overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase}
+  .ticker-track{display:inline-block;animation:tick 30s linear infinite}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  section{padding:62px 0}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#9a6a35;margin-bottom:12px;display:flex;align-items:center;gap:12px}
+  .eyebrow::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(154,106,53,.35),transparent);max-width:150px}
+  h2{font-size:clamp(34px,8vw,54px);color:var(--ink);margin-bottom:12px}
+  h2 em{font-style:italic;color:#9a6a35}
+  .sec-lead{max-width:620px;color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:26px}
+
+  .runway{background:var(--ink2);color:#fff;padding:64px 0 46px;overflow:hidden;position:relative}
+  .runway::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 45% at 50% -5%,rgba(217,160,91,.18),transparent 65%);pointer-events:none}
+  .runway .eyebrow{color:var(--gold)}
+  .runway h2{color:#fff}
+  .runway h2 em{color:var(--gold2)}
+  .runway .sec-lead{color:rgba(255,255,255,.72)}
+  .pr-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none;position:relative}
+  .pr-track::-webkit-scrollbar{display:none}
+  .pr-card{position:relative;display:block;flex:0 0 72vw;max-width:300px;scroll-snap-align:start;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#3a281c;text-decoration:none;box-shadow:0 22px 48px rgba(0,0,0,.4);isolation:isolate}
+  .pr-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+  .pr-card:hover img{transform:scale(1.06)}
+  .pr-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 42%,rgba(20,12,8,.18) 62%,rgba(20,12,8,.88) 100%)}
+  .pr-badge{position:absolute;top:12px;left:12px;z-index:3;background:var(--gold);color:var(--ink);font-size:10px;font-weight:800;padding:7px 10px;border-radius:999px}
+  .pr-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 16px;color:#fff}
+  .pr-cat{display:block;font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
+  .pr-name{display:block;font-family:var(--head);font-size:26px;line-height:1.05}
+  .pr-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+  .pr-price{font-size:13px;font-weight:600;color:rgba(255,255,255,.85)}
+  .pr-cta{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);padding:8px 11px;border-radius:999px;backdrop-filter:blur(6px);white-space:nowrap}
+  .pr-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:4px;position:relative}
+  .pr-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(217,160,91,.5);background:rgba(255,255,255,.05);color:var(--gold);font-size:19px;cursor:pointer;display:grid;place-items:center;transition:transform .25s,background .25s}
+  .pr-btn:hover{transform:translateY(-2px);background:rgba(217,160,91,.15)}
+  .pr-progress{width:min(46vw,280px);height:2px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+  .pr-progress span{display:block;height:100%;width:12%;background:var(--gold);transition:width .3s ease}
+
+  .steps-grid{display:grid;gap:14px;margin-top:8px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:transform .4s,box-shadow .4s}
+  .step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .step .num{font-family:var(--head);font-size:36px;color:var(--gold);line-height:1;display:block;margin-bottom:12px}
+  .step h3{font-size:26px;color:var(--ink);margin-bottom:8px}
+  .step p{font-size:14.5px;color:var(--muted);line-height:1.8}
+
+  .packs{background:var(--paper2)}
+  .pack-grid{display:grid;gap:16px}
+  .pack{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .4s,box-shadow .4s}
+  .pack:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .pack-media{aspect-ratio:16/10;overflow:hidden;background:#e9dcc8}
+  .pack-media img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+  .pack:hover .pack-media img{transform:scale(1.05)}
+  .pack-body{padding:24px 22px}
+  .pack-body .tag{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9a6a35}
+  .pack-body h3{font-size:30px;color:var(--ink);margin:8px 0}
+  .pack-body p{font-size:14.5px;color:var(--muted);line-height:1.8;margin-bottom:18px}
+
+  .enquiry{background:#fff}
+  .book-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 24px;box-shadow:var(--shadow);max-width:760px}
+  .form-grid{display:grid;gap:14px;margin-top:20px}
+  .field label{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .field input,.field select,.field textarea{width:100%;padding:14px 16px;border:1px solid #ddd0bf;border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--text);outline:none;transition:border-color .25s,box-shadow .25s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(217,160,91,.15)}
+  .field textarea{min-height:84px;resize:vertical}
+  .form-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7}
+
+  footer{background:var(--ink2);color:#fff;padding:42px 20px 28px;text-align:center}
+  .f-brand{font-family:var(--head);font-size:40px;color:var(--gold2);margin-bottom:6px}
+  .f-tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:18px}
+  .f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;margin:18px 0}
+  .f-links a{color:rgba(255,255,255,.75);text-decoration:none;font-size:13px}
+  .f-copy{font-size:12px;color:rgba(255,255,255,.4);line-height:1.8;max-width:680px;margin:20px auto 0}
+
+  .sticky{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,245,236,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .sticky a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 10px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}
+  .s-call{background:#fff;color:var(--ink);border:1px solid rgba(43,26,18,.18)}
+  .s-wa{background:#1f8f5f;color:#fff}
+
+  .reveal{opacity:0;transform:translateY(28px);filter:blur(5px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),filter .9s ease}
+  .reveal.show{opacity:1;transform:translateY(0);filter:blur(0)}
+
+  @media(min-width:820px){
+    body{padding-bottom:0}
+    .sticky{display:none}
+    .steps-grid{grid-template-columns:repeat(3,1fr)}
+    .pack-grid{grid-template-columns:1fr 1fr}
+    .pr-card{flex-basis:272px}
+    .form-grid{grid-template-columns:1fr 1fr}
+    .field.full{grid-column:span 2}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+    .reveal{opacity:1;transform:none;filter:none}
+  }
+</style>
+</head>
+<body>
+<p class="announce">Pan India Delivery &middot; Eco-Friendly &middot; 100% Edible Cups</p>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="CUP2EAT home">
+    <span class="mono">C2</span>
+    <span class="bname">CUP2EAT<small>Eat Your Drink</small></span>
+  </a>
+  <a class="nav-cta" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">Order / Enquire</a>
+</header>
+
+<section class="hero" id="home" style="padding-top:80px">
+  <div class="hero-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop" alt="Coffee served in a cup with coffee beans" fetchpriority="high"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <p class="kicker reveal">Edible Cups &middot; Zero Waste</p>
+    <h1 class="reveal">Drink karo.<br><em>Cup bhi khao.</em></h1>
+    <p class="lead reveal">CUP2EAT ke edible cups — chai, coffee, hot chocolate ya ice cream piyo, aur phir cup hi kha jao. Chocolate, Vanilla aur Elaichi flavours me available, poore India me delivery.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20edible%20cups%20order%20karne%20hain." target="_blank" rel="noopener">WhatsApp Par Order Karein</a>
+      <a class="btn btn-ghost" href="#runway">Flavours Dekhein</a>
+    </div>
+    <div class="chips reveal">
+      <span class="chip">🍫 Chocolate</span>
+      <span class="chip">🍦 Vanilla</span>
+      <span class="chip">🌿 Elaichi</span>
+      <span class="chip">♻️ Zero Waste</span>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span> &nbsp;✦&nbsp; EAT YOUR DRINK &nbsp;✦&nbsp; CHOCOLATE &nbsp;✦&nbsp; VANILLA &nbsp;✦&nbsp; ELAICHI &nbsp;✦&nbsp; WHOLESALE AVAILABLE &nbsp;✦&nbsp; PAN INDIA DELIVERY &nbsp;✦&nbsp; EAT YOUR DRINK &nbsp;✦&nbsp; CHOCOLATE &nbsp;✦&nbsp; VANILLA &nbsp;✦&nbsp; ELAICHI &nbsp;✦&nbsp; WHOLESALE AVAILABLE &nbsp;✦&nbsp; PAN INDIA DELIVERY </span></div></div>
+
+<section class="runway" id="runway">
+  <div class="wrap">
+    <p class="eyebrow reveal">Flavour Runway</p>
+    <h2 class="reveal">Apna flavour <em>chuno.</em></h2>
+    <p class="sec-lead reveal">Har flavour ka apna taste — photo par tap karo, order seedha WhatsApp par.</p>
+    <div class="pr-track" id="prTrack">
+      <a class="pr-card reveal" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20Chocolate%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener" aria-label="Chocolate edible cups — WhatsApp par order karein">
+        <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?q=80&w=900&auto=format&fit=crop" alt="Chocolate flavour edible cup" loading="lazy">
+        <span class="pr-badge">Bestseller</span><span class="pr-shade"></span>
+        <span class="pr-info"><span class="pr-cat">Chocolate Coated</span><span class="pr-name">Chocolate Cup</span><span class="pr-row"><span class="pr-price">Pack price WhatsApp par</span><span class="pr-cta">Order &rarr;</span></span></span>
+      </a>
+      <a class="pr-card reveal" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20Vanilla%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener" aria-label="Vanilla edible cups — WhatsApp par order karein">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=900&auto=format&fit=crop" alt="Vanilla flavour edible cup serving" loading="lazy">
+        <span class="pr-badge">New</span><span class="pr-shade"></span>
+        <span class="pr-info"><span class="pr-cat">Vanilla</span><span class="pr-name">Vanilla Cup</span><span class="pr-row"><span class="pr-price">Pack price WhatsApp par</span><span class="pr-cta">Order &rarr;</span></span></span>
+      </a>
+      <a class="pr-card reveal" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20Elaichi%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener" aria-label="Elaichi edible cups — WhatsApp par order karein">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=900&auto=format&fit=crop" alt="Elaichi chai flavour edible cup" loading="lazy">
+        <span class="pr-shade"></span>
+        <span class="pr-info"><span class="pr-cat">Elaichi Chai</span><span class="pr-name">Elaichi Cup</span><span class="pr-row"><span class="pr-price">Pack price WhatsApp par</span><span class="pr-cta">Order &rarr;</span></span></span>
+      </a>
+      <a class="pr-card reveal" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20wholesale%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener" aria-label="Wholesale edible cups — WhatsApp par enquire karein">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=900&auto=format&fit=crop" alt="Wholesale edible cups for cafes and tea carts" loading="lazy">
+        <span class="pr-badge">Wholesale</span><span class="pr-shade"></span>
+        <span class="pr-info"><span class="pr-cat">Cafes &middot; Tea Carts &middot; Events</span><span class="pr-name">Wholesale Pack</span><span class="pr-row"><span class="pr-price">Rate WhatsApp par enquire karein</span><span class="pr-cta">Enquire &rarr;</span></span></span>
+      </a>
+    </div>
+    <div class="pr-controls">
+      <button class="pr-btn" id="prPrev" type="button" aria-label="Previous flavours">&#8592;</button>
+      <div class="pr-progress" aria-hidden="true"><span id="prBarFill"></span></div>
+      <button class="pr-btn" id="prNext" type="button" aria-label="Next flavours">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow reveal">How It Works</p>
+    <h2 class="reveal">Sip. Bite. <em>Repeat.</em></h2>
+    <p class="sec-lead reveal">Paper cup phenkne ki tension nahi — CUP2EAT ke saath cup hi dessert hai.</p>
+    <div class="steps-grid">
+      <div class="step reveal"><span class="num">01</span><h3>Drink enjoy karo</h3><p>Chai, coffee, hot chocolate, ice cream ya koi bhi drink apne favourite flavour ke edible cup me serve karo.</p></div>
+      <div class="step reveal"><span class="num">02</span><h3>Cup bhi khao</h3><p>Drink khatam hone ke baad crunchy cup ko dessert ki tarah kha jao — extra taste, zero waste.</p></div>
+      <div class="step reveal"><span class="num">03</span><h3>Planet ko bhi khush rakho</h3><p>Eco-friendly concept — paper/plastic cups ki jagah edible alternative jo waste hi nahi banata.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="packs" id="packs">
+  <div class="wrap">
+    <p class="eyebrow reveal">Packs &amp; Wholesale</p>
+    <h2 class="reveal">Ghar ke liye, <em>business ke liye.</em></h2>
+    <p class="sec-lead reveal">Party ho, cafe ho ya tea cart — har kaam ke liye pack. Exact rate aur availability WhatsApp par turant mil jayegi.</p>
+    <div class="pack-grid">
+      <div class="pack reveal">
+        <div class="pack-media"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Coffee served in an edible cup" loading="lazy"></div>
+        <div class="pack-body">
+          <span class="tag">Retail Packs</span>
+          <h3>Home &amp; Party Packs</h3>
+          <p>Chocolate, Vanilla aur Elaichi flavours ke packs ghar, party aur office ke liye. Flavour aur pack size WhatsApp par final karein.</p>
+          <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20retail%20pack%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">Pack Details Lein</a>
+        </div>
+      </div>
+      <div class="pack reveal">
+        <div class="pack-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Coffee and beans representing cafe wholesale supply" loading="lazy"></div>
+        <div class="pack-body">
+          <span class="tag">Wholesale</span>
+          <h3>Cafe &amp; Tea Cart Supply</h3>
+          <p>Cafes, tea carts, stalls aur events ke liye wholesale supply. Sheher, quantity aur flavour batao — best rate WhatsApp par milega.</p>
+          <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20wholesale%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">Wholesale Enquire Karein</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="enquiry" id="enquire">
+  <div class="wrap">
+    <p class="eyebrow reveal">Enquiry Form</p>
+    <h2 class="reveal">Details bharo,<br><em>baat shuru karo.</em></h2>
+    <p class="sec-lead reveal">Neeche details bharo — WhatsApp par seedha message ban jayega. Hum flavour, pack aur rate confirm kar denge.</p>
+    <div class="book-card reveal">
+      <div class="form-grid">
+        <div class="field"><label for="name">Aapka Naam</label><input id="name" type="text" placeholder="Jaise: Rahul Sharma" autocomplete="name"></div>
+        <div class="field"><label for="city">Sheher (City)</label><input id="city" type="text" placeholder="Jaise: Gadchiroli / Nagpur" autocomplete="address-level2"></div>
+        <div class="field"><label for="interest">Kis me interest hai?</label>
+          <select id="interest">
+            <option>Chocolate Edible Cups</option>
+            <option>Vanilla Edible Cups</option>
+            <option>Elaichi Edible Cups</option>
+            <option>Mixed Flavours Pack</option>
+            <option>Wholesale / Cafe Supply</option>
+          </select>
+        </div>
+        <div class="field"><label for="qty">Kitne cups ke liye?</label>
+          <select id="qty">
+            <option>Party pack</option>
+            <option>100 - 200 cups</option>
+            <option>Wholesale pack (bulk)</option>
+            <option>Pehle details chahiye</option>
+          </select>
+        </div>
+        <div class="field full"><label for="msg">Kuch aur batana ho (optional)</label><textarea id="msg" placeholder="Flavour, date, ya business ke baare me kuch bhi..."></textarea></div>
+      </div>
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <button class="btn btn-gold" id="sendBtn" type="button">WhatsApp Par Enquiry Bhejein</button>
+        <a class="btn btn-ghost" style="color:var(--ink);border-color:rgba(43,26,18,.25);background:transparent" href="tel:+919818192575">Call: 98181 92575</a>
+      </div>
+      <p class="form-note">Ye button aapka WhatsApp kholega — message aap khud send karenge. Koi data store nahi hota.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">CUP2EAT</div>
+  <div class="f-tag">Eat Your Drink &middot; Edible Cups</div>
+  <div class="f-links">
+    <a href="#runway">Flavours</a>
+    <a href="#how">How It Works</a>
+    <a href="#packs">Packs &amp; Wholesale</a>
+    <a href="#enquire">Enquiry</a>
+  </div>
+  <div class="f-copy">
+    &copy; 2026 CUP2EAT — Demo website concept for presentation. Flavours, packs aur prices asli brand details se final honge.<br>
+    <span style="opacity:.7">Demo crafted by Apna Website Wala.</span>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="s-call" href="tel:+919818192575">📞 Call</a>
+  <a class="s-wa" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20edible%20cups%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">WhatsApp Enquire</a>
+</div>
+
+<script>
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, {threshold:.12}) : null;
+  document.querySelectorAll('.reveal').forEach(function(el, i){
+    el.style.transitionDelay = ((i % 3) * 0.1) + 's';
+    if(io) io.observe(el); else el.classList.add('show');
+  });
+
+  (function(){
+    var track = document.getElementById('prTrack');
+    if(!track) return;
+    var prev = document.getElementById('prPrev'), next = document.getElementById('prNext'), fill = document.getElementById('prBarFill');
+    function step(){ var c = track.querySelector('.pr-card'); return c ? c.getBoundingClientRect().width + 16 : 300; }
+    if(prev) prev.addEventListener('click', function(){ track.scrollBy({left:-step(), behavior:'smooth'}); });
+    if(next) next.addEventListener('click', function(){ track.scrollBy({left:step(), behavior:'smooth'}); });
+    function upd(){ var max = track.scrollWidth - track.clientWidth; var p = max > 0 ? track.scrollLeft / max : 0; if(fill) fill.style.width = (12 + p * 88) + '%'; }
+    track.addEventListener('scroll', upd, {passive:true});
+    upd();
+  })();
+
+  document.getElementById('sendBtn').addEventListener('click', function(){
+    var name = document.getElementById('name').value.trim();
+    var city = document.getElementById('city').value.trim();
+    var interest = document.getElementById('interest').value;
+    var qty = document.getElementById('qty').value;
+    var msg = document.getElementById('msg').value.trim();
+    if(!name){ alert('Kripya apna naam bharein.'); return; }
+    var text = 'Namaste CUP2EAT, mujhe edible cups ke baare me enquiry karni hai.\n\n'
+      + 'Naam: ' + name + '\n'
+      + (city ? 'Sheher: ' + city + '\n' : '')
+      + 'Interest: ' + interest + '\n'
+      + 'Quantity: ' + qty + '\n'
+      + (msg ? 'Message: ' + msg + '\n' : '');
+    window.open('https://wa.me/919818192575?text=' + encodeURIComponent(text), '_blank');
+  });
+</script>
+</body>
+</html>
