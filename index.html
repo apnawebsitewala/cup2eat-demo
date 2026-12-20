@@ -148,6 +148,19 @@
     .reveal{opacity:1;transform:none;filter:none}
   }
 </style>
+
+<style>
+.occ-grid{display:grid;gap:14px;margin-top:8px}
+.occ{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 20px;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease}
+.occ:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.occ .ic{font-size:27px;display:block;margin-bottom:11px}
+.occ h3{font-family:var(--head);font-size:24px;font-weight:500;color:var(--ink);margin-bottom:7px}
+.occ p{font-size:14px;color:var(--muted);line-height:1.75}
+.occ-cta{background:var(--ink);border-color:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.occ-cta h3{color:#fff}
+.occ-cta p{color:rgba(255,255,255,.72);margin-bottom:16px}
+@media(min-width:820px){.occ-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
 </head>
 <body>
 <p class="announce">Pan India Delivery &middot; Eco-Friendly &middot; 100% Edible Cups</p>
@@ -257,6 +270,27 @@
   </div>
 </section>
 
+
+<section id="occasions">
+  <div class="wrap">
+    <p class="eyebrow reveal">New Catalogue</p>
+    <h2 class="reveal">Har occasion ke liye<br><em>ek CUP2EAT.</em></h2>
+    <p class="sec-lead reveal">Cup-based desserts, flavours aur options — events se lekar corporate orders tak, har moment ke liye perfect serving.</p>
+    <div class="occ-grid">
+      <div class="occ reveal"><span class="ic">🎉</span><h3>Events &amp; Celebrations</h3><p>Shaadi, party aur celebrations ke liye unique serving jo guests ko hamesha yaad rahe.</p></div>
+      <div class="occ reveal"><span class="ic">🏢</span><h3>Corporate Orders</h3><p>Office events aur corporate gifting ke liye bulk packs — brand ke saath eco-friendly touch.</p></div>
+      <div class="occ reveal"><span class="ic">🎓</span><h3>College &amp; School Events</h3><p>College fests aur school events ke liye fun aur eco-friendly serving option.</p></div>
+      <div class="occ reveal"><span class="ic">🎁</span><h3>Gifting &amp; Bulk Orders</h3><p>Gift packs aur bulk orders ke liye Chocolate, Vanilla, Elaichi aur more flavours ka selection.</p></div>
+      <div class="occ reveal"><span class="ic">☕</span><h3>Cafés &amp; Businesses</h3><p>Cafe menu aur tea counters ke liye wholesale supply — customers ke liye naya experience.</p></div>
+      <div class="occ occ-cta reveal">
+        <h3>Bulk order plan kar rahe ho?</h3>
+        <p>Event ya business ke liye flavour aur quantity batao — best option WhatsApp par final karenge.</p>
+        <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20bulk%20order%20%2F%20event%20ke%20liye%20edible%20cups%20chahiye." target="_blank" rel="noopener">Bulk Enquiry Karein</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="enquiry" id="enquire">
   <div class="wrap">
     <p class="eyebrow reveal">Enquiry Form</p>
@@ -304,7 +338,7 @@
     <a href="#enquire">Enquiry</a>
   </div>
   <div class="f-copy">
-    &copy; 2026 CUP2EAT — Demo website concept for presentation. Flavours, packs aur prices asli brand details se final honge.<br>
+    Small Cup. Big Happiness. ❤️<br>&copy; 2026 CUP2EAT — Demo website concept for presentation. Flavours, packs aur prices asli brand details se final honge.<br>
     <span style="opacity:.7">Demo crafted by Apna Website Wala.</span>
   </div>
 </footer>
