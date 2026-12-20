@@ -161,6 +161,35 @@
 .occ-cta p{color:rgba(255,255,255,.72);margin-bottom:16px}
 @media(min-width:820px){.occ-grid{grid-template-columns:repeat(3,1fr)}}
 </style>
+
+<style>
+.cat-grid{display:grid;gap:16px;margin-top:8px}
+.cat-photo{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 14px 36px rgba(43,26,18,.08);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+.cat-photo:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.cat-photo .imgbox{aspect-ratio:1/1;overflow:hidden;background:#e9dcc8}
+.cat-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.cat-photo:hover img{transform:scale(1.04)}
+.cat-cap{padding:16px 18px 18px}
+.cat-cap strong{display:block;font-family:var(--head);font-size:21px;font-weight:500;color:var(--ink);line-height:1.15;margin-bottom:5px}
+.cat-cap span{font-size:13px;color:var(--muted);line-height:1.65}
+.cat-prices{display:grid;gap:16px;margin-top:18px}
+.price-card{background:var(--ink);color:#fff;border-radius:18px;padding:28px 24px;position:relative;overflow:hidden}
+.price-card.light{background:#fff;color:var(--text);border:1px solid var(--line)}
+.price-card .tag{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.price-card h3{font-size:30px;margin:9px 0 6px;color:inherit}
+.price-card h3,.price-card.light h3{color:var(--ink)}
+.price-card .amt{font-family:var(--head);font-size:clamp(38px,8vw,52px);line-height:1;color:var(--gold2);margin:10px 0 4px}
+.price-card.light .amt{color:#9a6a35}
+.price-card .per{font-size:13px;color:rgba(255,255,255,.65)}
+.price-card.light .per{color:var(--muted)}
+.price-card ul{list-style:none;margin:16px 0 20px;display:grid;gap:9px;font-size:14px}
+.price-card ul li::before{content:"✓ ";color:var(--gold);font-weight:700}
+.price-card.light ul li::before{color:#9a6a35}
+.cat-points{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.cat-points span{font-size:12.5px;font-weight:600;background:#fff;border:1px solid var(--line);color:var(--ink);padding:9px 14px;border-radius:999px}
+.cat-note{font-size:12px;color:var(--muted);line-height:1.75;margin-top:16px}
+@media(min-width:820px){.cat-grid{grid-template-columns:repeat(3,1fr)}.cat-prices{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 <p class="announce">Pan India Delivery &middot; Eco-Friendly &middot; 100% Edible Cups</p>
@@ -270,6 +299,66 @@
   </div>
 </section>
 
+
+
+<section id="catalogue">
+  <div class="wrap">
+    <p class="eyebrow reveal">New Catalogue &amp; Prices</p>
+    <h2 class="reveal">Catalogue dekho,<br><em>price jaano.</em></h2>
+    <p class="sec-lead reveal">Small Cup. Big Happiness. — CUP2EAT ke cup-based desserts, flavours aur packs ki poori jhalak, unhi ke post photos ke saath.</p>
+    <div class="cat-grid">
+      <figure class="cat-photo reveal">
+        <div class="imgbox"><img src="./photos/catalogue-cover.jpg" alt="CUP2EAT — Eat Your Drink, the cup you can eat" loading="lazy"></div>
+        <figcaption class="cat-cap"><strong>Eat Your Drink.</strong><span>The Cup You Can Eat — an edible way to make every sip more memorable.</span></figcaption>
+      </figure>
+      <figure class="cat-photo reveal">
+        <div class="imgbox"><img src="./photos/wholesale-3999.jpg" alt="CUP2EAT wholesale poster — three flavours, chai coffee ice cream" loading="lazy"></div>
+        <figcaption class="cat-cap"><strong>Wholesale — ₹3,999 / 396 Cups</strong><span>Chocolate, Vanilla, Elaichi. Chai &amp; Coffee, Ice Cream, Desserts ke liye. Is offer me delivery included thi.</span></figcaption>
+      </figure>
+      <figure class="cat-photo reveal">
+        <div class="imgbox"><img src="./photos/wholesale-3700.jpg" alt="CUP2EAT latest wholesale price poster — 396 cups per box" loading="lazy"></div>
+        <figcaption class="cat-cap"><strong>Latest — ₹3,700 / 396 Cups Per Box</strong><span>Limited time offer. Delivery charges extra, delivery available all over India.</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="cat-prices">
+      <div class="price-card reveal">
+        <span class="tag">Chocolate Lovers Pack</span>
+        <h3>200 Chocolate Coated Cups</h3>
+        <div class="amt">₹4,500</div>
+        <p class="per">Delivery included (selected cities offer)</p>
+        <ul>
+          <li>Chocolate coated edible cups</li>
+          <li>Chai, coffee aur hot chocolate ke liye perfect</li>
+          <li>Offer cities: Ghaziabad, Delhi NCR, Gurugram</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20200%20Chocolate%20Coated%20Cups%20pack%20(%E2%82%B94%2C500)%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">Is Pack Ke Liye Enquire Karein</a>
+      </div>
+      <div class="price-card light reveal">
+        <span class="tag">Wholesale Box · 100 ml</span>
+        <h3>396 Cups Per Box</h3>
+        <div class="amt">₹3,700</div>
+        <p class="per">Latest wholesale price · Limited time offer</p>
+        <ul>
+          <li>3 flavours: Chocolate · Vanilla · Elaichi</li>
+          <li>Delivery charges extra — all over India delivery available</li>
+          <li>Cafés, restaurants, food businesses aur events ke liye ideal</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/919818192575?text=Namaste%20CUP2EAT%2C%20mujhe%20Wholesale%20Box%20396%20Cups%20(%E2%82%B93%2C700)%20ke%20baare%20me%20details%20chahiye." target="_blank" rel="noopener">Wholesale Enquire Karein</a>
+      </div>
+    </div>
+
+    <div class="cat-points reveal">
+      <span>✓ FSSAI Registered</span>
+      <span>✓ Eco-Friendly &amp; Biodegradable</span>
+      <span>✓ 100 ml Capacity</span>
+      <span>✓ Chai · Coffee · Hot Chocolate</span>
+      <span>✓ Ice Cream &amp; Desserts</span>
+      <span>✓ Premium Quality</span>
+    </div>
+    <p class="cat-note">* Prices brand ke public post offers se liye gaye hain — offers ke hisaab se rate badal sakta hai, final rate WhatsApp par confirm karein. Demo presentation ke liye brand ke post photos use kiye gaye hain.</p>
+  </div>
+</section>
 
 <section id="occasions">
   <div class="wrap">
