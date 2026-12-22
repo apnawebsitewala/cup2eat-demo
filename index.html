@@ -267,6 +267,74 @@
   ]
 }
 </script>
+
+<style>
+.sys{background:#fff}
+.sys-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:6px 0 22px}
+.sys-tab{border:1px solid rgba(43,26,18,.22);background:#fff;color:var(--ink);font-family:var(--body);font-size:13px;font-weight:700;padding:11px 17px;border-radius:999px;cursor:pointer;transition:all .3s ease}
+.sys-tab:hover{transform:translateY(-2px);border-color:var(--gold)}
+.sys-tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sys-panel{display:none}
+.sys-panel.active{display:block;animation:sysIn .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sysIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.sys-note{font-size:12.5px;color:#9a6a35;background:#fdf3e3;border:1px solid #f0dcbb;border-radius:10px;padding:11px 15px;margin-bottom:18px;line-height:1.65}
+.kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+.kpi span{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.kpi strong{font-family:var(--head);font-size:32px;font-weight:500;color:var(--ink);line-height:1}
+.kpi em{display:block;font-style:normal;font-size:11.5px;color:#1f8f5f;font-weight:700;margin-top:6px}
+.chart-card,.table-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px;margin-bottom:16px}
+.chart-card h3,.table-card h3,.inv-paper h3{font-size:24px;color:var(--ink);margin-bottom:14px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:130px;padding-top:8px}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.bar-col i{display:block;width:100%;max-width:44px;background:linear-gradient(180deg,var(--gold),#9a6a35);border-radius:7px 7px 3px 3px;animation:barGrow 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes barGrow{from{height:0 !important}}
+.bar-col span{font-size:10.5px;color:var(--muted);font-weight:600}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:560px}
+th{text-align:left;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding:10px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid #f0e6d8;color:var(--text)}
+.pill{font-size:10.5px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pill.green{background:#e3f4ea;color:#146c43}.pill.amber{background:#fdf0d8;color:#8a5f14}.pill.grey{background:#efe9e0;color:#77675b}
+.login-card{max-width:480px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow)}
+.login-card h3{font-size:28px;color:var(--ink);margin-bottom:6px}
+.login-card p{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.login-card .field{margin-bottom:12px}
+.login-msg{display:none;margin-top:14px;font-size:13px;color:#146c43;background:#e3f4ea;border-radius:10px;padding:11px 14px;line-height:1.6}
+.login-msg.show{display:block}
+.myorders{margin-top:18px;display:grid;gap:10px;max-width:480px}
+.mo-row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:13.5px}
+.mo-row strong{color:var(--ink)}
+.inv-paper{max-width:640px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 24px 60px rgba(43,26,18,.12);padding:30px 26px}
+.inv-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:2px dashed rgba(43,26,18,.18);padding-bottom:16px;margin-bottom:16px}
+.inv-brand{font-family:var(--head);font-size:30px;color:var(--ink);line-height:1}
+.inv-brand small{display:block;font-family:var(--body);font-size:10px;font-weight:700;letter-spacing:.18em;color:#9a6a35;margin-top:5px}
+.inv-meta{text-align:right;font-size:12.5px;color:var(--muted);line-height:1.7}
+.inv-meta strong{color:var(--ink)}
+.inv-row{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding:9px 0;border-bottom:1px solid #f0e6d8}
+.inv-row.total{border-bottom:0;border-top:2px solid var(--ink);margin-top:6px;padding-top:14px;font-weight:700;color:var(--ink)}
+.inv-foot{font-size:12px;color:var(--muted);line-height:1.75;margin-top:16px}
+.track-box{max-width:640px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.track-form{display:flex;gap:10px;flex-wrap:wrap}
+.track-form input{flex:1;min-width:170px;padding:14px 16px;border:1px solid #ddd0bf;border-radius:999px;font:inherit;font-size:15px;text-transform:uppercase;outline:none;background:#fff}
+.track-form input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(217,160,91,.15)}
+.track-result{display:none;margin-top:22px}
+.track-result.show{display:block;animation:sysIn .5s ease both}
+.track-result .ord{font-size:14px;color:var(--muted);margin-bottom:16px;line-height:1.7}
+.track-result .ord strong{color:var(--ink)}
+.steps{display:grid;gap:0}
+.tstep{display:flex;gap:14px;position:relative;padding-bottom:22px}
+.tstep::before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:#e6d7c2}
+.tstep:last-child::before{display:none}
+.tstep .dot{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid #d9c8ae;display:grid;place-items:center;font-size:12px;color:#b39b78;z-index:1}
+.tstep.done .dot{background:#1f8f5f;border-color:#1f8f5f;color:#fff}
+.tstep.now .dot{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.tstep b{display:block;font-size:15px;color:var(--ink)}
+.tstep span{font-size:12.5px;color:var(--muted)}
+.track-err{display:none;margin-top:16px;font-size:13px;color:#8a3b12;background:#fdeee3;border-radius:10px;padding:11px 14px}
+.track-err.show{display:block}
+@media(min-width:820px){.kpi-grid{grid-template-columns:repeat(4,1fr)}}
+</style>
 </head>
 <body>
 <p class="announce">Pan India Delivery &middot; Eco-Friendly &middot; 100% Edible Cups</p>
@@ -437,6 +505,102 @@
   </div>
 </section>
 
+
+<section class="sys" id="system-preview">
+  <div class="wrap">
+    <p class="eyebrow reveal">System Preview</p>
+    <h2 class="reveal">Website ke <em>andar</em> kya chalega?</h2>
+    <p class="sec-lead reveal">Customer login, admin dashboard, automatic invoice aur order tracking — final website me ye sab real me kaam karega. Neeche demo preview hai, data sample hai.</p>
+    <p class="sys-note reveal">Ye preview hai jo Varun ji ko dikhane ke liye hai — real site me ye panel Shopify/WooCommerce par chalega, jahan aap phone se hi orders, stock aur payments manage karoge.</p>
+
+    <div class="sys-tabs reveal" role="tablist" aria-label="System preview tabs">
+      <button class="sys-tab active" type="button" data-tab="admin" role="tab" aria-selected="true">Admin Dashboard</button>
+      <button class="sys-tab" type="button" data-tab="login" role="tab" aria-selected="false">Customer Login</button>
+      <button class="sys-tab" type="button" data-tab="invoice" role="tab" aria-selected="false">Sample Invoice</button>
+      <button class="sys-tab" type="button" data-tab="track" role="tab" aria-selected="false">Track Order</button>
+    </div>
+
+    <div class="sys-panel active" data-panel="admin">
+      <div class="kpi-grid">
+        <div class="kpi"><span>Orders Today</span><strong>12</strong><em>▲ kal se zyada</em></div>
+        <div class="kpi"><span>Revenue (Demo)</span><strong>₹18,450</strong><em>▲ 18% is hafte</em></div>
+        <div class="kpi"><span>Cups In Stock</span><strong>4,280</strong><em>3 flavours</em></div>
+        <div class="kpi"><span>Dispatch Pending</span><strong>3</strong><em>Packed &amp; ready</em></div>
+      </div>
+      <div class="chart-card">
+        <h3>Is hafte ke orders</h3>
+        <div class="bars">
+          <div class="bar-col"><i style="height:42%"></i><span>Mon</span></div>
+          <div class="bar-col"><i style="height:58%"></i><span>Tue</span></div>
+          <div class="bar-col"><i style="height:50%"></i><span>Wed</span></div>
+          <div class="bar-col"><i style="height:72%"></i><span>Thu</span></div>
+          <div class="bar-col"><i style="height:66%"></i><span>Fri</span></div>
+          <div class="bar-col"><i style="height:92%"></i><span>Sat</span></div>
+          <div class="bar-col"><i style="height:80%"></i><span>Sun</span></div>
+        </div>
+      </div>
+      <div class="table-card">
+        <h3>Recent Orders</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Order ID</th><th>Customer</th><th>Pack</th><th>Amount</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><strong>C2E-1025</strong></td><td>Demo Customer, Delhi</td><td>Chocolate Coated · 200</td><td>₹4,500</td><td><span class="pill green">Delivered</span></td></tr>
+            <tr><td><strong>C2E-1024</strong></td><td>Demo Cafe, Nagpur</td><td>Wholesale Box · 396</td><td>₹3,700</td><td><span class="pill amber">Shipped</span></td></tr>
+            <tr><td><strong>C2E-1023</strong></td><td>Demo Store, Indore</td><td>Wholesale Box · 396</td><td>₹3,700</td><td><span class="pill grey">Packed</span></td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.7">Stock alert (demo): Elaichi flavour low chal raha hai — admin ko dashboard me hi warning milegi.</p>
+      </div>
+    </div>
+
+    <div class="sys-panel" data-panel="login">
+      <div class="login-card">
+        <h3>Customer Login</h3>
+        <p>Real website me customer yahan register/login karke apne saare orders, invoice aur tracking ek jagah dekhega.</p>
+        <div class="field"><label for="loginMobile">Mobile number / Email</label><input id="loginMobile" type="text" placeholder="Jaise: 98765 43210" autocomplete="username"></div>
+        <button class="btn btn-gold" id="loginBtn" type="button" style="width:100%">OTP / Login (Demo)</button>
+        <p class="login-msg" id="loginMsg">Ye demo preview hai — real site me yahan OTP/Email login chalega aur neeche customer ke purane orders dikhenge.</p>
+      </div>
+      <div class="myorders">
+        <div class="mo-row"><span><strong>C2E-1025</strong> · Chocolate Coated 200</span><span class="pill green">Delivered</span></div>
+        <div class="mo-row"><span><strong>C2E-1024</strong> · Wholesale Box 396</span><span class="pill amber">Shipped</span></div>
+      </div>
+    </div>
+
+    <div class="sys-panel" data-panel="invoice">
+      <div class="inv-paper">
+        <div class="inv-head">
+          <div class="inv-brand">CUP2EAT<small>Eat Your Drink</small></div>
+          <div class="inv-meta"><strong>Tax Invoice (Sample)</strong><br>Invoice #: INV-2026-1024<br>Date: 20 Dec 2026</div>
+        </div>
+        <div class="inv-row"><span>Billed to</span><span style="text-align:right">Demo Customer<br>Gadchiroli, Maharashtra 442605</span></div>
+        <div class="inv-row"><span>GSTIN (Customer)</span><span>-- aapka GST number final site par aayega --</span></div>
+        <div class="inv-row"><span>Wholesale Box — 396 Edible Cups (100 ml)<br><small style="color:var(--muted)">Chocolate · Vanilla · Elaichi</small></span><span>₹3,700</span></div>
+        <div class="inv-row"><span>Delivery charges</span><span>At actuals (confirm on order)</span></div>
+        <div class="inv-row total"><span>Total Payable</span><span>₹3,700 + Delivery</span></div>
+        <p class="inv-foot">Ye sample invoice hai preview ke liye. Final website me har order par automatic invoice generate hoga — customer download kar sakega aur admin ko copy milegi. Payment: UPI / Online (brand account). Dhanyawaad!<br><span style="opacity:.75">CUP2EAT · Sample invoice data — asli details final site par lagenge.</span></p>
+      </div>
+    </div>
+
+    <div class="sys-panel" data-panel="track">
+      <div class="track-box">
+        <h3 style="font-size:28px;color:var(--ink);margin-bottom:6px">Track Your Order</h3>
+        <p style="font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:18px">Order ID daal kar status dekho. Demo ke liye try karo: <strong style="color:var(--ink)">C2E-1024</strong> ya <strong style="color:var(--ink)">C2E-1025</strong></p>
+        <div class="track-form">
+          <input id="trackInput" type="text" value="C2E-1024" placeholder="Order ID daalo" aria-label="Order ID">
+          <button class="btn btn-gold" id="trackBtn" type="button">Track Karo</button>
+        </div>
+        <p class="track-err" id="trackErr">Ye order ID demo me nahi mili. C2E-1024 ya C2E-1025 try karo.</p>
+        <div class="track-result" id="trackResult">
+          <p class="ord" id="trackOrd"></p>
+          <div class="steps" id="trackSteps"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section id="occasions">
   <div class="wrap">
     <p class="eyebrow reveal">New Catalogue</p>
@@ -519,6 +683,7 @@
     <a href="#runway">Flavours</a>
     <a href="#how">How It Works</a>
     <a href="#packs">Packs &amp; Wholesale</a>
+    <a href="#system-preview">System Preview</a>
     <a href="#faq">FAQ</a>
     <a href="#enquire">Enquiry</a>
   </div>
@@ -569,6 +734,75 @@
       + (msg ? 'Message: ' + msg + '\n' : '');
     window.open('https://wa.me/919818192575?text=' + encodeURIComponent(text), '_blank');
   });
+</script>
+
+<script>
+(function(){
+  // System preview tabs
+  var tabs = document.querySelectorAll('.sys-tab');
+  var panels = document.querySelectorAll('.sys-panel');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-tab');
+      tabs.forEach(function(b){ b.classList.toggle('active', b === btn); b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+      panels.forEach(function(pn){ pn.classList.toggle('active', pn.getAttribute('data-panel') === key); });
+    });
+  });
+
+  // Login demo button
+  var loginBtn = document.getElementById('loginBtn');
+  var loginMsg = document.getElementById('loginMsg');
+  if(loginBtn && loginMsg){
+    loginBtn.addEventListener('click', function(){ loginMsg.classList.add('show'); });
+  }
+
+  // Track order demo (front-end sample data only)
+  var demoOrders = {
+    'C2E-1024': {
+      item: 'Wholesale Box · 396 Cups (₹3,700)',
+      stage: 2,
+      info: 'Demo Cafe, Nagpur · Order placed 19 Dec · Expected delivery: 23 Dec'
+    },
+    'C2E-1025': {
+      item: 'Chocolate Coated · 200 Cups (₹4,500)',
+      stage: 3,
+      info: 'Demo Customer, Delhi · Delivered on 18 Dec'
+    }
+  };
+  var stepNames = [
+    ['Order placed', 'Order confirm ho gaya'],
+    ['Packed', 'Cups pack ho gaye'],
+    ['Shipped', 'Dispatch ho gaya — tracking chal raha hai'],
+    ['Delivered', 'Delivery complete']
+  ];
+  var trackBtn = document.getElementById('trackBtn');
+  var trackInput = document.getElementById('trackInput');
+  var trackResult = document.getElementById('trackResult');
+  var trackOrd = document.getElementById('trackOrd');
+  var trackSteps = document.getElementById('trackSteps');
+  var trackErr = document.getElementById('trackErr');
+
+  function renderTrack(){
+    var id = (trackInput.value || '').trim().toUpperCase();
+    var ord = demoOrders[id];
+    if(!ord){
+      trackResult.classList.remove('show');
+      trackErr.classList.add('show');
+      return;
+    }
+    trackErr.classList.remove('show');
+    trackOrd.innerHTML = '<strong>' + id + '</strong> · ' + ord.item + '<br>' + ord.info;
+    trackSteps.innerHTML = stepNames.map(function(st, i){
+      var cls = i < ord.stage ? 'done' : (i === ord.stage ? 'now' : '');
+      var mark = i < ord.stage ? '✓' : (i + 1);
+      return '<div class="tstep ' + cls + '"><span class="dot">' + mark + '</span><div><b>' + st[0] + '</b><span>' + st[1] + '</span></div></div>';
+    }).join('');
+    trackResult.classList.add('show');
+  }
+  if(trackBtn) trackBtn.addEventListener('click', renderTrack);
+  if(trackInput) trackInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); renderTrack(); } });
+  if(trackBtn) renderTrack();
+})();
 </script>
 </body>
 </html>
