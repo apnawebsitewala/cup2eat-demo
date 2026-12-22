@@ -396,6 +396,35 @@ td{padding:12px 10px;border-bottom:1px solid #f0e6d8;color:var(--text)}
 @media(prefers-reduced-motion:reduce){.cart-drawer,.cart-overlay,.cart-toast{transition:none}.cart-count.pop{animation:none}}
 :focus-visible{outline:3px solid rgba(217,160,91,.65);outline-offset:2px}
 </style>
+
+<style>
+.ehero{background:linear-gradient(180deg,#FBF3EA 0%,#FFFDF9 100%);color:var(--ink);font-family:var(--body);padding:32px 0 24px;overflow:hidden;position:relative}
+.ehero::before{content:"";position:absolute;top:-120px;right:-80px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(217,160,91,.20),transparent 68%);pointer-events:none}
+.ehero-grid{display:grid;gap:28px;align-items:center;position:relative}
+.ehero-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #ead9c8;color:#9a6a35;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px;margin-bottom:18px}
+.ehero-copy h1{font-size:clamp(38px,7.5vw,64px);line-height:1.0;margin-bottom:14px}
+.ehero-copy h1 em{font-style:italic;color:#9a6a35}
+.ehero-sub{color:var(--muted);font-size:16px;line-height:1.8;max-width:540px;margin-bottom:22px}
+.btn-dark{background:var(--ink);color:#fff;box-shadow:0 14px 30px rgba(43,26,18,.22)}
+.ehero-cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.ecat{font-size:12px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:999px;text-decoration:none;transition:all .25s ease}
+.ecat:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 10px 22px rgba(43,26,18,.08)}
+.ehero-stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.ehero-stats div strong{display:block;font-family:var(--head);font-size:26px;font-weight:500;color:var(--ink);line-height:1}
+.ehero-stats div span{font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.ehero-media{position:relative;width:100%;max-width:470px;margin:0 auto}
+.ehero-main{border-radius:22px;overflow:hidden;aspect-ratio:1/1;background:#e9dcc8;box-shadow:0 28px 60px rgba(43,26,18,.20);border:1px solid rgba(43,26,18,.08)}
+.ehero-main img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.ehero-media:hover .ehero-main img{transform:scale(1.04)}
+.ehero-price{position:absolute;top:14px;right:14px;background:var(--ink);color:var(--gold2);font-size:12px;font-weight:800;padding:10px 14px;border-radius:999px;box-shadow:0 12px 26px rgba(0,0,0,.28)}
+.ehero-float{position:absolute;left:10px;bottom:14px;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,.18);display:flex;align-items:center;gap:11px;padding:9px 15px 9px 9px;animation:eFloat 5s ease-in-out infinite}
+.ehero-float img{width:50px;height:50px;object-fit:cover;border-radius:9px;display:block}
+.ehero-float strong{display:block;font-size:13.5px;color:var(--ink);line-height:1.3}
+.ehero-float span{display:block;font-size:11.5px;color:#9a6a35;font-weight:700}
+@keyframes eFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(min-width:820px){.ehero-grid{grid-template-columns:1.05fr .95fr;gap:52px}.ehero-media{margin:0}}
+@media(prefers-reduced-motion:reduce){.ehero-float{animation:none}.ehero-main img{transition:none}}
+</style>
 </head>
 <body>
 <div class="shop-progress" id="shopProgress"></div>
@@ -405,25 +434,39 @@ td{padding:12px 10px;border-bottom:1px solid #f0e6d8;color:var(--text)}
     <span class="mono">C2</span>
     <span class="bname">CUP2EAT<small>Eat Your Drink</small></span>
   </a>
-  <div style="display:flex;gap:10px;align-items:center"><a class="nav-cta" href="#enquire" target="_blank" rel="noopener">Order / Enquire</a><button class="cart-btn" id="cartOpen" type="button" aria-label="Cart kholen">&#128722;<span class="cart-count" id="cartCount">0</span></button></div>
+  <div style="display:flex;gap:10px;align-items:center"><a class="nav-cta" href="#runway">Shop Now</a><button class="cart-btn" id="cartOpen" type="button" aria-label="Cart kholen">&#128722;<span class="cart-count" id="cartCount">0</span></button></div>
 </header>
 
-<section class="hero" id="home" style="padding-top:80px">
-  <div class="hero-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop" alt="Coffee served in a cup with coffee beans" fetchpriority="high"></div>
-  <div class="hero-shade"></div>
-  <div class="hero-inner">
-    <p class="kicker reveal">Edible Cups &middot; Zero Waste</p>
-    <h1 class="reveal">Drink karo.<br><em>Cup bhi khao.</em></h1>
-    <p class="lead reveal">CUP2EAT ke edible cups — chai, coffee, hot chocolate ya ice cream piyo, aur phir cup hi kha jao. Chocolate, Vanilla aur Elaichi flavours me available, poore India me delivery.</p>
-    <div class="cta-row reveal">
-      <a class="btn btn-gold" href="#runway">Buy Now — Order Online</a>
-      <a class="btn btn-ghost" href="#runway">Flavours Dekhein</a>
+<section class="ehero" id="home">
+  <div class="wrap ehero-grid">
+    <div class="ehero-copy reveal">
+      <p class="ehero-badge">&#9733; FSSAI Registered &middot; Pan India Delivery</p>
+      <h1>Eat Your Drink!<br><em>Edible Cups</em> Wholesale.</h1>
+      <p class="ehero-sub">Chocolate, Vanilla aur Elaichi edible cups — chai, coffee, hot chocolate aur ice cream ke liye. Cafés, tea carts aur events ke liye wholesale packs, seedha online order karo.</p>
+      <div class="cta-row" style="margin-top:0">
+        <a class="btn btn-gold" href="#runway">Shop Bestsellers &darr;</a>
+        <a class="btn btn-dark" href="#catalogue">Wholesale Packs Dekhein</a>
+      </div>
+      <div class="ehero-cats">
+        <a class="ecat" href="#runway">🍫 Chocolate Cups</a>
+        <a class="ecat" href="#runway">🍦 Vanilla Cups</a>
+        <a class="ecat" href="#runway">🌿 Elaichi Cups</a>
+        <a class="ecat" href="#catalogue">📦 Wholesale Box</a>
+      </div>
+      <div class="ehero-stats">
+        <div><strong>3</strong><span>Flavours</span></div>
+        <div><strong>100<span style="font-size:15px"> ml</span></strong><span>Cup Size</span></div>
+        <div><strong>396</strong><span>Cups / Box</span></div>
+        <div><strong>100%</strong><span>Edible</span></div>
+      </div>
     </div>
-    <div class="chips reveal">
-      <span class="chip">🍫 Chocolate</span>
-      <span class="chip">🍦 Vanilla</span>
-      <span class="chip">🌿 Elaichi</span>
-      <span class="chip">♻️ Zero Waste</span>
+    <div class="ehero-media reveal">
+      <div class="ehero-main"><img src="./photos/wholesale-3700.jpg" alt="CUP2EAT wholesale edible cups — 396 cups per box poster" fetchpriority="high"></div>
+      <span class="ehero-price">₹3,700 · 396 Cups</span>
+      <div class="ehero-float">
+        <img src="./photos/catalogue-cover.jpg" alt="CUP2EAT edible cup">
+        <div><strong>Chocolate · Vanilla · Elaichi</strong><span>3 Flavours Available</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -474,49 +517,6 @@ td{padding:12px 10px;border-bottom:1px solid #f0e6d8;color:var(--text)}
     </div>
   </div>
 </section>
-
-<section id="how">
-  <div class="wrap">
-    <p class="eyebrow reveal">How It Works</p>
-    <h2 class="reveal">Sip. Bite. <em>Repeat.</em></h2>
-    <p class="sec-lead reveal">Paper cup phenkne ki tension nahi — CUP2EAT ke saath cup hi dessert hai.</p>
-    <div class="steps-grid">
-      <div class="step reveal"><span class="num">01</span><h3>Drink enjoy karo</h3><p>Chai, coffee, hot chocolate, ice cream ya koi bhi drink apne favourite flavour ke edible cup me serve karo.</p></div>
-      <div class="step reveal"><span class="num">02</span><h3>Cup bhi khao</h3><p>Drink khatam hone ke baad crunchy cup ko dessert ki tarah kha jao — extra taste, zero waste.</p></div>
-      <div class="step reveal"><span class="num">03</span><h3>Planet ko bhi khush rakho</h3><p>Eco-friendly concept — paper/plastic cups ki jagah edible alternative jo waste hi nahi banata.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="packs" id="packs">
-  <div class="wrap">
-    <p class="eyebrow reveal">Packs &amp; Wholesale</p>
-    <h2 class="reveal">Ghar ke liye, <em>business ke liye.</em></h2>
-    <p class="sec-lead reveal">Party ho, cafe ho ya tea cart — har kaam ke liye pack. Exact rate aur availability order page par turant dikhegi.</p>
-    <div class="pack-grid">
-      <div class="pack reveal">
-        <div class="pack-media"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Coffee served in an edible cup" loading="lazy"></div>
-        <div class="pack-body">
-          <span class="tag">Retail Packs</span>
-          <h3>Home &amp; Party Packs</h3>
-          <p>Chocolate, Vanilla aur Elaichi flavours ke packs ghar, party aur office ke liye. Flavour aur pack size website par final karein.</p>
-          <a class="btn btn-gold" href="#enquire" target="_blank" rel="noopener">Pack Details Lein</a>
-        </div>
-      </div>
-      <div class="pack reveal">
-        <div class="pack-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Coffee and beans representing cafe wholesale supply" loading="lazy"></div>
-        <div class="pack-body">
-          <span class="tag">Wholesale</span>
-          <h3>Cafe &amp; Tea Cart Supply</h3>
-          <p>Cafes, tea carts, stalls aur events ke liye wholesale supply. Sheher, quantity aur flavour batao — best rate website par milega.</p>
-          <a class="btn btn-gold" href="#enquire" target="_blank" rel="noopener">Wholesale Enquire Karein</a><button class="btn btn-addcart btn-addcart-light" type="button" data-addcart="Wholesale Box 396 Cups" data-price="3700">Add to Cart</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 
 <section id="catalogue">
   <div class="wrap">
@@ -577,6 +577,49 @@ td{padding:12px 10px;border-bottom:1px solid #f0e6d8;color:var(--text)}
   </div>
 </section>
 
+
+<section class="packs" id="packs">
+  <div class="wrap">
+    <p class="eyebrow reveal">Packs &amp; Wholesale</p>
+    <h2 class="reveal">Ghar ke liye, <em>business ke liye.</em></h2>
+    <p class="sec-lead reveal">Party ho, cafe ho ya tea cart — har kaam ke liye pack. Exact rate aur availability order page par turant dikhegi.</p>
+    <div class="pack-grid">
+      <div class="pack reveal">
+        <div class="pack-media"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Coffee served in an edible cup" loading="lazy"></div>
+        <div class="pack-body">
+          <span class="tag">Retail Packs</span>
+          <h3>Home &amp; Party Packs</h3>
+          <p>Chocolate, Vanilla aur Elaichi flavours ke packs ghar, party aur office ke liye. Flavour aur pack size website par final karein.</p>
+          <a class="btn btn-gold" href="#enquire" target="_blank" rel="noopener">Pack Details Lein</a>
+        </div>
+      </div>
+      <div class="pack reveal">
+        <div class="pack-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Coffee and beans representing cafe wholesale supply" loading="lazy"></div>
+        <div class="pack-body">
+          <span class="tag">Wholesale</span>
+          <h3>Cafe &amp; Tea Cart Supply</h3>
+          <p>Cafes, tea carts, stalls aur events ke liye wholesale supply. Sheher, quantity aur flavour batao — best rate website par milega.</p>
+          <a class="btn btn-gold" href="#enquire" target="_blank" rel="noopener">Wholesale Enquire Karein</a><button class="btn btn-addcart btn-addcart-light" type="button" data-addcart="Wholesale Box 396 Cups" data-price="3700">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow reveal">How It Works</p>
+    <h2 class="reveal">Sip. Bite. <em>Repeat.</em></h2>
+    <p class="sec-lead reveal">Paper cup phenkne ki tension nahi — CUP2EAT ke saath cup hi dessert hai.</p>
+    <div class="steps-grid">
+      <div class="step reveal"><span class="num">01</span><h3>Drink enjoy karo</h3><p>Chai, coffee, hot chocolate, ice cream ya koi bhi drink apne favourite flavour ke edible cup me serve karo.</p></div>
+      <div class="step reveal"><span class="num">02</span><h3>Cup bhi khao</h3><p>Drink khatam hone ke baad crunchy cup ko dessert ki tarah kha jao — extra taste, zero waste.</p></div>
+      <div class="step reveal"><span class="num">03</span><h3>Planet ko bhi khush rakho</h3><p>Eco-friendly concept — paper/plastic cups ki jagah edible alternative jo waste hi nahi banata.</p></div>
+    </div>
+  </div>
+</section>
 
 <section class="sys" id="system-preview">
   <div class="wrap">
